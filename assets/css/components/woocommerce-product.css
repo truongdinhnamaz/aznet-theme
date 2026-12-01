@@ -184,6 +184,19 @@
     line-height: var(--aznet-theme-line-height-meta);
 }
 
+.single-product #main .product_meta {
+    display: flex;
+    flex-direction: column;
+    gap: var(--aznet-theme-space-1, 0.35rem);
+    margin-top: var(--aznet-theme-space-3, 1rem);
+    padding-top: var(--aznet-theme-space-3, 1rem);
+    border-top: 1px solid var(--aznet-theme-border, #d7e0e7);
+}
+
+.single-product #main .product_meta > span {
+    display: block;
+}
+
 .single-product #main form.cart,
 .single-product #main .variations_form {
     display: flex;
